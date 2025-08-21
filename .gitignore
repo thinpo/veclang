@@ -1,0 +1,37 @@
+# Zig build artifacts
+.zig-cache/
+zig-out/
+
+# Local development files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Parquet test files
+*.parquet
+
+# Temporary files
+*.bak
+*.orig
